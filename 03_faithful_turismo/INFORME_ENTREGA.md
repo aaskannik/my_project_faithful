@@ -38,14 +38,14 @@ Los graficos son de tipo boxplot e histograma, para los dos grupos de erupciones
 
 ## 7. Hallazgos principales
 
-**Hallazgo 1:** Hay dos patrones de tiempos más frecuentes en duración de erupciones igual que los tiempos de espera. Vemos situación bivariante con concentración de tiempos más cortos y más largos. 
-**Hallazgo 2:** Los tiempos promedios y medianos son distintos y no aparecen confiables.   
-**Hallazgo 3:** [opcional]
+**Hallazgo 1:** Hay dos patrones de tiempos más frecuentes en duración de erupciones igual que los tiempos de espera. Vemos situación bimodal con concentración de tiempos más cortos y más largos. 
+**Hallazgo 2:** Los tiempos promedios y medianos son distintos y no parecen confiables.   
+**Hallazgo 3:** Puede que falten algunos datos que pudieran aclarar la distribución bimodal. Hay que pedir más datos y aclarar de dónde vienen las dos zonas de acumulación en cada grupo (de tiempos de espera y de duración de erupción)
 
 ## 8. Recomendación y límites
 
-**Recomendación prudente:** [completar]  
-**Limitaciones y datos que faltan:** [completar]
+**Recomendación prudente:** De momento se podrían proponer visitas de alrededor de 1.5 horas para seguramente coger una erupción.
+**Limitaciones y datos que faltan:** puede ser que falten datos de observación como estación en que se grabaron que pueden afectar las recomendaciones y la distribución bimodal.
 
 ## 9. Control de versiones
 
